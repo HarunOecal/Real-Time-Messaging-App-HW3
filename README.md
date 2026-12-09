@@ -2,7 +2,6 @@
 
 ## Student Information
 - Name: Harun Halil Öcal
-- Student ID: 23063487564
 - Course: BIM493 - Mobile Programming I
 - Assignment: 3
 
